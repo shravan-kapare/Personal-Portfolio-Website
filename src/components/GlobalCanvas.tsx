@@ -162,9 +162,7 @@ function CameraController() {
   return null;
 }
 
-import TechGalaxy from "./TechGalaxy";
-
-export default function GlobalCanvas({ skills = [] }: { skills?: any[] }) {
+export default function GlobalCanvas() {
   return (
     <div className="fixed inset-0 w-full h-full pointer-events-none z-[-1] bg-black">
       <Canvas camera={{ position: [0, 0, 5], fov: 75 }} gl={{ antialias: false, powerPreference: "high-performance" }}>
@@ -175,7 +173,6 @@ export default function GlobalCanvas({ skills = [] }: { skills?: any[] }) {
         
         <Suspense fallback={null}>
           <ParticleEnvironment />
-          {skills && skills.length > 0 && <TechGalaxy skills={skills} />}
           <CameraController />
         </Suspense>
       </Canvas>

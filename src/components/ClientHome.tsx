@@ -257,7 +257,7 @@ export default function ClientHome({
       style={{ fontFamily: "var(--font-space), sans-serif" }}
     >
       <LoadingScreen />
-      {theme === "cosmic" && <GlobalCanvas skills={skillsData.items} />}
+      {theme === "cosmic" && <GlobalCanvas />}
       <Navbar 
         sectionsData={sectionsData.map(s => ({
           ...s,
