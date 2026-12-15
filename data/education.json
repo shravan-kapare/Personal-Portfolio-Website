@@ -9,8 +9,8 @@
       "id": "84c48c2b-e559-4054-85d7-a6e3fbbd33e4",
       "degree": "Bachelor of Technology in Computer Science & Engineering",
       "institution": "Tatyasaheb Kore Institute of Engineering and Technology",
-      "duration": "2023 - 2027",
-      "grade": "CGPA: 8.90",
+      "timeline": "2023 - 2027",
+      "cgpa": "8.7",
       "description": "Focus on Software Development, Artificial Intelligence, and Computer Science fundamentals.",
       "coursework": [
         "Data Structures",
@@ -27,8 +27,8 @@
       "id": "38118c9c-ea26-44b7-9970-7562e86b2e75",
       "degree": "Higher Secondary",
       "institution": "Yashwantrao Chavan Warana Mahavidyalaya",
-      "duration": "2023",
-      "grade": "67%",
+      "timeline": "2023",
+      "cgpa": "67%",
       "description": "Pre-university education with a focus on science and mathematics.",
       "coursework": []
     },
@@ -36,8 +36,8 @@
       "id": "a2652e96-e4ea-457f-b866-467deea443c4",
       "degree": "Secondary School",
       "institution": "Yashwant International English Academy",
-      "duration": "2021",
-      "grade": "88%",
+      "timeline": "2021",
+      "cgpa": "88%",
       "description": "Foundation studies.",
       "coursework": []
     }
